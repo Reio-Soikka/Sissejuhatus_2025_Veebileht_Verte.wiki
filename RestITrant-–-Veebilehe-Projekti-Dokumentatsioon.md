@@ -38,7 +38,7 @@ Reio tegi Githubi repositooriumi valmis ja lisas kõik osalejad.
 Karl tegi väikse commiti. 
 
 # 4. Arendusprotsess ja Logid
-## Arendus toimus GitHubi keskkonnas. Koodi stabiilsuse tagamiseks kasutasime eraldi harusid (branches):
+## Arendus toimus GitHubi keskkonnas. Koodi stabiilsuse tagamiseks kasutasime eraldi harusid:
 
 main haru sisaldab lõplikku, kontrollitud versiooni.
 
