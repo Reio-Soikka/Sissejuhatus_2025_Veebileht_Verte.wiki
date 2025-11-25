@@ -1,4 +1,4 @@
-1. Projekti kirjeldus ja eesmärk
+# 1. Projekti kirjeldus ja eesmärk
 Meie projekti eesmärgiks oli luua kaasaegne, IT-teemaline restorani veebileht "RestITrant". Veebileht ühendab endas kõrgtehnoloogilise huumori ja kulinaaria, pakkudes külastajatele unikaalset "süsteemi poolt optimeeritud" toiduelamust.
 
 Veebileht koosneb neljast alamlehest:
@@ -11,10 +11,8 @@ Broneering: Võimaldab kasutajal broneerida lauda (kasutades JavaScripti validee
 
 Kontakt: Info restorani asukoha ja kontaktide kohta.
 
-2. Tiimiliikmed
+# 2. Tiimiliikmed
 Savva Novikov
-
 Reio Soikka
-
 Karl Teetlaus
 
