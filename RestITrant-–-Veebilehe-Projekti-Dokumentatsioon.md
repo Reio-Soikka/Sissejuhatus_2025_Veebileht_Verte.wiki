@@ -37,6 +37,8 @@ Koodi valideerimine ja vigade parandus.
 Reio tegi Githubi repositooriumi valmis ja lisas kõik osalejad. 
 Karl tegi väikse commiti. 
 
+Poistele ei annaks rohkem kui 0.5x projekti täishinnast.
+
 # 4. Arendusprotsess ja Logid
 ## Arendus toimus GitHubi keskkonnas. Koodi stabiilsuse tagamiseks kasutasime eraldi harusid:
 
